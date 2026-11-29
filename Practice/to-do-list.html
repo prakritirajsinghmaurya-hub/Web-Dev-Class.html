@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        #sec{
+            height: 100vh; width: 100vw;
+            display: flex; justify-content: center; align-items: center;
+            background-color: green;
+        }
+        #box{
+            height: 500px; width: 400px;
+            background-color: white;
+            border-radius: 10%;
+            display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+        }
+        #inp{
+            height: 100px; width: 50%;
+            display: flex;
+            justify-content: center; align-items: center;
+            justify-content: space-around;
+
+        }
+        #list{
+            height: 400px; width: 100%;
+            display: flex; justify-content: center; align-items: center;
+        }
+        button{
+            width: 30px; height: 20px;
+            border-radius: 5px; border: none; 
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <section id="sec">
+        <div id="box">
+            <div id="inp">
+                <input type="text">
+                <button>+</button>
+            </div>
+            <section id="list">
+
+            </section>
+        </div>
+    </section>
+</body>
+</html>

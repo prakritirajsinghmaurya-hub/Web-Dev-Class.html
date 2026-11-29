@@ -113,42 +113,44 @@
 
     <script>
         
-        let inp = document.getElementById("inp");
-        let btn = document.querySelectorAll(".btn");
-        let equal = document.querySelector(".btn:last-child");
-        let clear = document.querySelector(".btn:first-child");
+        // let inp = document.getElementById("inp");
+        // let btn = document.querySelectorAll(".btn");
+        // let equal = document.querySelector(".btn:last-child");
+        // let clear = document.querySelector(".btn:first-child");
 
-        for(let i=0; i<btn.length; i++){
-            btn[i].addEventListener("click", function(){
-                if(btn[i].innerText === "="){
-                    inp.value = eval(inp.value);
-                } else if(btn[i].innerText === "C"){
-                    inp.value = "";
-                }else if(btn[i].innerText === "del"){
-                    inp.value = inp.value.slice(0, -1);
-                } else {
-                    inp.value += btn[i].innerText;
-                }
-            });
-        }
-
-        // let button = document.querySelectorAll('.btn');
-        // let inp = document.querySelector('#inp');
-        // let equal = document.querySelector('#equal');
-        // let C = document.querySelector('#clear');
-
-        // for(let btn of button){
-        //     btn.addEventListener("click", function(){
-        //         let text = btn.innerText
-        //         if(text==='C'){
-        //             inp.value=""
-        //         }else if(text==="="){
-        //             inp.value=eval(inp.value)
-        //         }else{
-        //             inp.value+=text
+        // for(let i=0; i<btn.length; i++){
+        //     btn[i].addEventListener("click", function(){
+        //         if(btn[i].innerText === "="){
+        //             inp.value = eval(inp.value);
+        //         } else if(btn[i].innerText === "C"){
+        //             inp.value = "";
+        //         }else if(btn[i].innerText === "del"){
+        //             inp.value = inp.value.slice(0, -1);
+        //         } else {
+        //             inp.value += btn[i].innerText;
         //         }
-        //     })
+        //     });
         // }
+
+        let button = document.querySelectorAll('.btn');
+        let input = document.querySelector('#inp');
+        let eql = document.querySelector('#equal');
+        let C = document.querySelector('#clear');
+
+        for(let btn of button){
+            btn.addEventListener("click", function(){
+                let text = btn.innerText
+                if(text==='C'){
+                    inp.value=""
+                }else if(text==="="){
+                    inp.value=eval(inp.value)
+                }else if(text==="del"){
+                    inp.value = inp.value.slice(0, -1);
+                }else{
+                    inp.value+=text
+                }
+            })
+        }
 
     </script>
 </body>
