@@ -163,6 +163,33 @@ function check(a) {
 ans = check(-5);
 console.log("check:", ans);
 
+// Q3. Function to return the smallest of two numbers
+function smaller(a,b){
+            if(a<=b){
+                return a;
+            }else{
+                return b;
+            }
+        }
+    smaller(4,5)
+
+// Q4. Function to return the average of three numbers
+function avg(a,b,c){
+            return (a+b+c)/3;
+        }
+    avg(2,3,4);
+
+// Q5. Function to return the category based on age
+function age(a){
+            if(a<13){
+                return "child"; 
+            }else if(a>13 && a<=19){
+                return "teenager";
+            }else{
+                return "adult";
+            }
+        }
+    age(20);
     </script>
 </body>
 </html>

@@ -111,7 +111,7 @@
         <div id="text">My-todo-list</div>
         <div id="add">
             
-                <input id="box" type="text" id="todo-input" placeholder="Enter a task">
+                <input id="box" type="text" id="list" placeholder="Enter a task">
             
             <button id="add-button">Add Task</button>
         </div>
@@ -123,31 +123,58 @@
     </div>
 
     <script>
-        const addButton = document.getElementById('add-button');
-        const todoList = document.getElementById('todo-list');
-        const todoInput = document.getElementById('box');
+        const addButton = document.getElementbyId('add-button');
+        const todoList = document.getElementbyId('list');
+        const inp = document.getElementbyId('box');
 
-        addButton.addEventListener('click', function() {
-            const taskText = todoInput.value.trim();
-            if (taskText !== '') {
+        addButton.addEventListener('click', function(){
+            const text = inp.value;
+            if(text !== ''){
                 const li = document.createElement('li');
-                const taskDiv = document.createElement('div');
-                taskDiv.id = 'todo-text';
-                taskDiv.textContent = taskText;
+                const div = document.createElement('div');
+                div.id = 'todo-text';
+                div.textContent = text;
 
                 const removeButton = document.createElement('button');
                 removeButton.textContent = 'remove';
-                removeButton.addEventListener('click', function() {
+                removeButton.addEventListener('click', function(){
                     todoList.removeChild(li);
                 });
 
-                li.appendChild(taskDiv);
-                li.appendChild(removeButton);
+                li.appendChild(div);
+                li.appendChild('removeButton');
                 todoList.appendChild(li);
 
-                todoInput.value = '';
+                inp.value = '';
+
             }
         });
+
+        // const addButton = document.getElementById('add-button');
+        // const todoList = document.getElementById('todo-list');
+        // const todoInput = document.getElementById('box');
+
+        // addButton.addEventListener('click', function() {
+        //     const taskText = todoInput.value;
+        //     if (taskText !== '') {
+        //         const li = document.createElement('li');
+        //         const taskDiv = document.createElement('div');
+        //         taskDiv.id = 'todo-text';
+        //         taskDiv.textContent = taskText;
+
+        //         const removeButton = document.createElement('button');
+        //         removeButton.textContent = 'remove';
+        //         removeButton.addEventListener('click', function() {
+        //             todoList.removeChild(li);
+        //         });
+
+        //         li.appendChild(taskDiv);
+        //         li.appendChild(removeButton);
+        //         todoList.appendChild(li);
+
+        //         todoInput.value = '';
+        //     }
+        // });
 
         
     </script>

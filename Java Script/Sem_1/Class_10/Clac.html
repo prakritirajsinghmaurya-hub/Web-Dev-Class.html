@@ -113,23 +113,43 @@
 
     <script>
         
-        let inp = document.getElementById("inp");
-        let btn = document.querySelectorAll(".btn");
-        let equal = document.querySelector(".btn:last-child");
-        let clear = document.querySelector(".btn:first-child");
+        // let inp = document.getElementById("inp");
+        // let btn = document.querySelectorAll(".btn");
+        // let equal = document.querySelector(".btn:last-child");
+        // let clear = document.querySelector(".btn:first-child");
+
+        // for(let i=0; i<btn.length; i++){
+        //     btn[i].addEventListener("click", function(){
+        //         if(btn[i].innerText === "="){
+        //             inp.value = eval(inp.value);
+        //         } else if(btn[i].innerText === "C"){
+        //             inp.value = "";
+        //         }else if(btn[i].innerText === "del"){
+        //             inp.value = inp.value.slice(0, -1);
+        //         } else {
+        //             inp.value += btn[i].innerText;
+        //         }
+        //     });
+        // }
+
+        let inp = document.querySelector("#inp");
+        let btn = document.querySelectorAll("button");
+        let eql = document.querySelector('#equal');
+        let C = document.querySelector('#clear');
 
         for(let i=0; i<btn.length; i++){
             btn[i].addEventListener("click", function(){
-                if(btn[i].innerText === "="){
-                    inp.value = eval(inp.value);
-                } else if(btn[i].innerText === "C"){
+                let text = btn[i].innerText;
+                if(text === 'C'){
                     inp.value = "";
-                }else if(btn[i].innerText === "del"){
+                }else if(text === "="){
+                    inp.value = eval(inp.value);
+                }else if(text === "del"){
                     inp.value = inp.value.slice(0, -1);
-                } else {
-                    inp.value += btn[i].innerText;
+                }else {
+                    inp.value += text;
                 }
-            });
+            })
         }
 
         // let btn = document.querySelectorAll('.btn');
